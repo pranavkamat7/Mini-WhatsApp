@@ -1,0 +1,139 @@
+/* Google font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f2fe, #f0fdf4);
+  min-height: 100vh;
+  padding: 30px;
+  color: #1f2937;
+}
+
+/* Headings */
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #0f172a;
+}
+
+/* Buttons */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* Forms */
+form {
+  margin: 10px 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #2563eb;
+}
+
+/* Chat container */
+.chat {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Message bubble */
+.msg {
+  background: #eff6ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.msg p {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+/* From & To text */
+.chat p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.chat i {
+  color: #2563eb;
+  font-weight: 500;
+}
+
+/* Buttons inside chat */
+.msg form {
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.msg form button {
+  background: #22c55e;
+}
+
+.msg form:last-child button {
+  background: #ef4444;
+}
+
+.msg form button:hover {
+  opacity: 0.85;
+}
+
+/* Date & time */
+.chat hr {
+  margin: 10px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+.chat p:last-child,
+.chat p:nth-last-child(2) {
+  font-size: 12px;
+  color: #64748b;
+  text-align: right;
+}
+
+/* New & Edit page form box */
+body > form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* New Chat button alignment */
+form[action="/chats/new"] {
+  text-align: center;
+}
